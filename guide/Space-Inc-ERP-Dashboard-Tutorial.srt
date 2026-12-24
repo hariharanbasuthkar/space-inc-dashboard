@@ -1,0 +1,1032 @@
+1
+00:00:00,900 --> 00:00:02,470
+Welcome.
+
+2
+00:00:02,470 --> 00:00:05,257
+This video shows you every page and
+
+3
+00:00:05,257 --> 00:00:08,044
+every button in your new dashboard.
+
+4
+00:00:08,044 --> 00:00:11,476
+The names and amounts you will see are made up,
+
+5
+00:00:11,476 --> 00:00:13,448
+so you can practise freely.
+
+6
+00:00:14,148 --> 00:00:16,509
+On the left is the menu.
+
+7
+00:00:16,509 --> 00:00:19,564
+The pages are grouped under projects,
+
+8
+00:00:19,564 --> 00:00:22,453
+on site, buying, money and reports.
+
+9
+00:00:22,453 --> 00:00:23,495
+On a phone,
+
+10
+00:00:23,495 --> 00:00:26,432
+tap Menu at the top to open it.
+
+11
+00:00:26,432 --> 00:00:28,420
+Before you type anything,
+
+12
+00:00:28,420 --> 00:00:30,488
+choose your own name here.
+
+13
+00:00:30,488 --> 00:00:33,792
+Every change is saved under that name.
+
+14
+00:00:33,792 --> 00:00:35,406
+After most changes,
+
+15
+00:00:35,406 --> 00:00:38,805
+a black bar appears with an Undo button.
+
+16
+00:00:38,805 --> 00:00:41,744
+You have eight seconds to press it.
+
+17
+00:00:42,444 --> 00:00:45,736
+The Clients page is your starting point.
+
+18
+00:00:45,736 --> 00:00:48,269
+These totals cover every client:
+
+19
+00:00:48,269 --> 00:00:49,456
+cash remaining,
+
+20
+00:00:49,456 --> 00:00:51,673
+money received, money spent,
+
+21
+00:00:51,673 --> 00:00:53,810
+and money still to collect.
+
+22
+00:00:53,810 --> 00:00:55,668
+Click a client to see all
+
+23
+00:00:55,668 --> 00:00:57,675
+of their projects together.
+
+24
+00:00:57,675 --> 00:01:01,386
+Or click one project to see it by itself.
+
+25
+00:01:01,386 --> 00:01:03,609
+To create a new project,
+
+26
+00:01:03,609 --> 00:01:05,277
+press New project.
+
+27
+00:01:05,277 --> 00:01:07,556
+Pick a client from the list,
+
+28
+00:01:07,556 --> 00:01:09,103
+or type a new name.
+
+29
+00:01:09,103 --> 00:01:11,101
+Give the project a name,
+
+30
+00:01:11,101 --> 00:01:13,848
+the area, and the contract value.
+
+31
+00:01:13,848 --> 00:01:17,471
+That is the full amount the client agreed to pay.
+
+32
+00:01:17,471 --> 00:01:19,486
+Then press Save.
+
+33
+00:01:19,486 --> 00:01:21,355
+Check the spelling first,
+
+34
+00:01:21,355 --> 00:01:23,373
+because a project cannot be
+
+35
+00:01:23,373 --> 00:01:25,616
+renamed later in this version.
+
+36
+00:01:26,316 --> 00:01:29,914
+Add entry is the button you will use most.
+
+37
+00:01:29,914 --> 00:01:33,383
+First choose what kind of entry it is.
+
+38
+00:01:33,383 --> 00:01:35,246
+There are four.
+
+39
+00:01:35,246 --> 00:01:38,411
+For spending, type the full bill amount,
+
+40
+00:01:38,411 --> 00:01:39,519
+including GST.
+
+41
+00:01:39,519 --> 00:01:42,346
+Check the date, say who was paid,
+
+42
+00:01:42,346 --> 00:01:45,258
+choose the type, and the GST rate.
+
+43
+00:01:45,258 --> 00:01:48,281
+A note is useful for the bill number.
+
+44
+00:01:48,281 --> 00:01:50,744
+If the bill is not paid yet,
+
+45
+00:01:50,744 --> 00:01:52,503
+untick Already paid.
+
+46
+00:01:52,503 --> 00:01:55,386
+It will wait under unpaid bills.
+
+47
+00:01:55,386 --> 00:01:57,401
+Then press Save.
+
+48
+00:01:57,401 --> 00:01:59,038
+For material bought,
+
+49
+00:01:59,038 --> 00:02:02,149
+use the same material name every time,
+
+50
+00:02:02,149 --> 00:02:03,868
+so the stock adds up.
+
+51
+00:02:03,868 --> 00:02:06,281
+Enter the quantity and unit,
+
+52
+00:02:06,281 --> 00:02:08,090
+and the price of one.
+
+53
+00:02:08,090 --> 00:02:10,871
+The total is worked out for you.
+
+54
+00:02:10,871 --> 00:02:14,416
+Material used takes stock off the site.
+
+55
+00:02:14,416 --> 00:02:17,121
+There is no money in this one.
+
+56
+00:02:17,121 --> 00:02:19,029
+And Money received is for
+
+57
+00:02:19,029 --> 00:02:20,936
+payments from the client.
+
+58
+00:02:21,636 --> 00:02:22,948
+To fix an entry,
+
+59
+00:02:22,948 --> 00:02:26,637
+open the project and press Edit on that line.
+
+60
+00:02:26,637 --> 00:02:29,966
+Change what is wrong, and press Save.
+
+61
+00:02:29,966 --> 00:02:33,117
+To remove the entry, press Delete.
+
+62
+00:02:33,117 --> 00:02:35,515
+Deleted the wrong one?
+
+63
+00:02:35,515 --> 00:02:37,952
+Press Undo straight away.
+
+64
+00:02:38,652 --> 00:02:41,661
+Each project shows where the money went,
+
+65
+00:02:41,661 --> 00:02:44,444
+with five tabs below for the details.
+
+66
+00:02:44,444 --> 00:02:46,800
+When you pay a waiting bill,
+
+67
+00:02:46,800 --> 00:02:48,398
+press Mark as paid.
+
+68
+00:02:48,398 --> 00:02:50,840
+Download for Excel saves all
+
+69
+00:02:50,840 --> 00:02:53,194
+of these entries as a file.
+
+70
+00:02:53,194 --> 00:02:56,708
+The Materials tab shows what was bought,
+
+71
+00:02:56,708 --> 00:02:58,640
+used and left on site.
+
+72
+00:02:58,640 --> 00:03:02,060
+The Workers tab shows everyone who worked here,
+
+73
+00:03:02,060 --> 00:03:05,552
+with their days and wages for this project only.
+
+74
+00:03:06,252 --> 00:03:10,398
+The Company page puts every project in one place.
+
+75
+00:03:10,398 --> 00:03:13,137
+Filter the spending by client,
+
+76
+00:03:13,137 --> 00:03:15,054
+by month, or by type.
+
+77
+00:03:15,054 --> 00:03:17,864
+The total changes to match.
+
+78
+00:03:18,564 --> 00:03:22,519
+Planning compares each budget with the real cost.
+
+79
+00:03:22,519 --> 00:03:26,193
+Above one hundred percent, it turns red.
+
+80
+00:03:26,193 --> 00:03:29,177
+Click a project to open its plan.
+
+81
+00:03:29,177 --> 00:03:31,458
+Set budget lets you enter a
+
+82
+00:03:31,458 --> 00:03:33,909
+budget for each type of cost.
+
+83
+00:03:33,909 --> 00:03:36,414
+Here the bar is the cost so far,
+
+84
+00:03:36,414 --> 00:03:38,527
+and the line is the budget.
+
+85
+00:03:38,527 --> 00:03:41,217
+Add step adds a stage of the work,
+
+86
+00:03:41,217 --> 00:03:42,800
+with a planned date.
+
+87
+00:03:42,800 --> 00:03:44,915
+When a step is complete,
+
+88
+00:03:44,915 --> 00:03:46,677
+press Mark finished.
+
+89
+00:03:46,677 --> 00:03:49,075
+Edit changes a step.
+
+90
+00:03:49,075 --> 00:03:50,238
+To delete it,
+
+91
+00:03:50,238 --> 00:03:52,832
+tick this box and press Save.
+
+92
+00:03:53,532 --> 00:03:55,924
+A BOQ is the list of work,
+
+93
+00:03:55,924 --> 00:03:58,316
+with quantities and rates.
+
+94
+00:03:58,316 --> 00:04:01,059
+First, choose the project.
+
+95
+00:04:01,059 --> 00:04:04,515
+Press Add item for each piece of work.
+
+96
+00:04:04,515 --> 00:04:06,787
+Enter the rate the client pays,
+
+97
+00:04:06,787 --> 00:04:08,839
+and what it should cost you.
+
+98
+00:04:08,839 --> 00:04:11,709
+The client never sees this figure.
+
+99
+00:04:11,709 --> 00:04:15,383
+Edit changes an item, or deletes it.
+
+100
+00:04:15,383 --> 00:04:19,561
+See the quote opens a clean copy for the client,
+
+101
+00:04:19,561 --> 00:04:22,347
+ready to print or save as a PDF.
+
+102
+00:04:22,347 --> 00:04:24,322
+When the client agrees,
+
+103
+00:04:24,322 --> 00:04:26,212
+press Client accepted.
+
+104
+00:04:26,212 --> 00:04:29,018
+The total becomes the contract value,
+
+105
+00:04:29,018 --> 00:04:31,520
+and your costs become the budget.
+
+106
+00:04:32,220 --> 00:04:34,407
+On the Cost by item tab,
+
+107
+00:04:34,407 --> 00:04:37,961
+choose which item each cost belongs to.
+
+108
+00:04:37,961 --> 00:04:40,984
+You will see at once what is over.
+
+109
+00:04:40,984 --> 00:04:42,438
+On Payment stages,
+
+110
+00:04:42,438 --> 00:04:46,073
+add each stage and its share of the contract.
+
+111
+00:04:46,073 --> 00:04:49,262
+You can link a stage to a planning step.
+
+112
+00:04:49,262 --> 00:04:52,680
+When it is ready, press Make invoice.
+
+113
+00:04:52,680 --> 00:04:55,404
+If the client asks for more,
+
+114
+00:04:55,404 --> 00:04:56,864
+use Extra work.
+
+115
+00:04:56,864 --> 00:05:00,104
+Enter your price and your planned cost.
+
+116
+00:05:00,104 --> 00:05:02,152
+Copy for client gives you a
+
+117
+00:05:02,152 --> 00:05:04,504
+message to paste into WhatsApp.
+
+118
+00:05:04,504 --> 00:05:07,884
+And Record answer saves their reply.
+
+119
+00:05:07,884 --> 00:05:11,480
+A yes updates the contract and the budget.
+
+120
+00:05:12,180 --> 00:05:15,842
+Every site sends one short report a day.
+
+121
+00:05:15,842 --> 00:05:19,796
+The top line shows who has not sent one yet.
+
+122
+00:05:19,796 --> 00:05:22,946
+Press Add report, write what was done,
+
+123
+00:05:22,946 --> 00:05:24,356
+note any problem,
+
+124
+00:05:24,356 --> 00:05:26,594
+and add up to three photos.
+
+125
+00:05:26,594 --> 00:05:29,504
+Edit lets you correct it later.
+
+126
+00:05:30,204 --> 00:05:34,299
+Design approvals keeps every version of a drawing.
+
+127
+00:05:34,299 --> 00:05:35,755
+Press Add drawing,
+
+128
+00:05:35,755 --> 00:05:38,100
+and paste a link to the file.
+
+129
+00:05:38,100 --> 00:05:40,107
+When the client replies,
+
+130
+00:05:40,107 --> 00:05:41,779
+press Record answer,
+
+131
+00:05:41,779 --> 00:05:44,873
+and choose Approved, or Make changes.
+
+132
+00:05:44,873 --> 00:05:48,560
+Then use Add new version for the next one.
+
+133
+00:05:49,260 --> 00:05:51,586
+Snags are the small problems
+
+134
+00:05:51,586 --> 00:05:53,496
+to fix before handover.
+
+135
+00:05:53,496 --> 00:05:55,085
+Press Add problem,
+
+136
+00:05:55,085 --> 00:05:57,998
+say who will fix it, and by when.
+
+137
+00:05:57,998 --> 00:06:00,932
+Press Mark fixed when it is done.
+
+138
+00:06:00,932 --> 00:06:04,327
+Hand over works only when every problem is fixed
+
+139
+00:06:04,327 --> 00:06:07,297
+and the other planning steps are finished.
+
+140
+00:06:07,297 --> 00:06:09,682
+Then list the warranties.
+
+141
+00:06:09,682 --> 00:06:13,520
+You are reminded thirty days before one ends.
+
+142
+00:06:14,220 --> 00:06:16,461
+Press New work order to agree
+
+143
+00:06:16,461 --> 00:06:18,239
+the work and its value.
+
+144
+00:06:18,239 --> 00:06:20,956
+Choose the TDS rate.
+
+145
+00:06:20,956 --> 00:06:23,622
+Check it with your accountant.
+
+146
+00:06:23,622 --> 00:06:27,588
+Give advance records money given before the work.
+
+147
+00:06:27,588 --> 00:06:30,484
+And Add bill enters the work done.
+
+148
+00:06:30,484 --> 00:06:33,340
+Take back part of the advance here,
+
+149
+00:06:33,340 --> 00:06:35,624
+and see exactly what to pay.
+
+150
+00:06:36,324 --> 00:06:39,284
+Buying starts with a New request.
+
+151
+00:06:39,284 --> 00:06:42,422
+Say what you need, and how much.
+
+152
+00:06:42,422 --> 00:06:45,623
+Add two or three quotes to compare.
+
+153
+00:06:45,623 --> 00:06:48,872
+The owner presses Review, picks a vendor,
+
+154
+00:06:48,872 --> 00:06:51,567
+and approves it, or turns it down.
+
+155
+00:06:51,567 --> 00:06:53,363
+Copy order gives you the
+
+156
+00:06:53,363 --> 00:06:55,458
+order to send to the vendor.
+
+157
+00:06:55,458 --> 00:06:58,302
+When it arrives, press Receive.
+
+158
+00:06:58,302 --> 00:07:00,563
+If only part of it came,
+
+159
+00:07:00,563 --> 00:07:02,919
+enter just that quantity.
+
+160
+00:07:02,919 --> 00:07:06,287
+The stock and the bill are both added for you.
+
+161
+00:07:06,287 --> 00:07:10,280
+Large bills also need the owner to press Approve.
+
+162
+00:07:10,980 --> 00:07:13,736
+Stock shows what is at each site,
+
+163
+00:07:13,736 --> 00:07:15,573
+and in the main store.
+
+164
+00:07:15,573 --> 00:07:19,080
+Record use, when material is used.
+
+165
+00:07:19,080 --> 00:07:22,996
+Move stock sends it from one place to another.
+
+166
+00:07:22,996 --> 00:07:26,466
+Choose where it is going, and how much.
+
+167
+00:07:26,466 --> 00:07:29,861
+Lower down, add the quantity you planned,
+
+168
+00:07:29,861 --> 00:07:31,351
+with normal waste.
+
+169
+00:07:31,351 --> 00:07:35,360
+The result shows if a site has used too much.
+
+170
+00:07:36,060 --> 00:07:38,931
+First, fill in Our details.
+
+171
+00:07:38,931 --> 00:07:42,030
+They are printed on every invoice.
+
+172
+00:07:42,030 --> 00:07:44,645
+Then press New invoice.
+
+173
+00:07:44,645 --> 00:07:46,574
+Say what it is for,
+
+174
+00:07:46,574 --> 00:07:49,620
+and the amount, including GST.
+
+175
+00:07:49,620 --> 00:07:51,986
+This line shows how much of the
+
+176
+00:07:51,986 --> 00:07:54,505
+contract is still to be invoiced.
+
+177
+00:07:54,505 --> 00:07:56,836
+Copy reminder writes a polite
+
+178
+00:07:56,836 --> 00:07:59,007
+message for a late payment.
+
+179
+00:07:59,007 --> 00:08:02,043
+Click an invoice number to open it.
+
+180
+00:08:02,043 --> 00:08:03,957
+Here you can print it,
+
+181
+00:08:03,957 --> 00:08:06,392
+or cancel it, with a reason.
+
+182
+00:08:07,092 --> 00:08:09,038
+Add each worker once,
+
+183
+00:08:09,038 --> 00:08:10,983
+with their daily pay.
+
+184
+00:08:10,983 --> 00:08:13,972
+Choose the site they are working at,
+
+185
+00:08:13,972 --> 00:08:15,218
+then tap a day.
+
+186
+00:08:15,218 --> 00:08:17,187
+One tap is a full day,
+
+187
+00:08:17,187 --> 00:08:20,231
+two taps is half, three clears it.
+
+188
+00:08:20,231 --> 00:08:22,834
+If someone moves to another site,
+
+189
+00:08:22,834 --> 00:08:24,569
+change the site first,
+
+190
+00:08:24,569 --> 00:08:26,698
+and then mark the next day.
+
+191
+00:08:26,698 --> 00:08:28,634
+At the end of the week,
+
+192
+00:08:28,634 --> 00:08:30,486
+press Make wage bills.
+
+193
+00:08:30,486 --> 00:08:33,190
+Each site gets its own bill.
+
+194
+00:08:33,190 --> 00:08:36,152
+Use Previous week to look back.
+
+195
+00:08:36,852 --> 00:08:39,253
+The Accounts page fills itself
+
+196
+00:08:39,253 --> 00:08:41,815
+in from your invoices and bills.
+
+197
+00:08:41,815 --> 00:08:43,524
+The tabs show profit,
+
+198
+00:08:43,524 --> 00:08:46,292
+the balance sheet and the ledgers.
+
+199
+00:08:46,292 --> 00:08:48,735
+For costs like office rent,
+
+200
+00:08:48,735 --> 00:08:51,088
+use Office or other entry.
+
+201
+00:08:51,088 --> 00:08:53,259
+Choose where the money went,
+
+202
+00:08:53,259 --> 00:08:55,042
+and where it came from.
+
+203
+00:08:55,042 --> 00:08:56,827
+Under Bank matching,
+
+204
+00:08:56,827 --> 00:08:58,970
+add your bank statement.
+
+205
+00:08:58,970 --> 00:09:00,801
+Anything missing from the
+
+206
+00:09:00,801 --> 00:09:02,924
+books can be added from here.
+
+207
+00:09:02,924 --> 00:09:05,651
+Close a period locks past months,
+
+208
+00:09:05,651 --> 00:09:08,048
+and only the owner can do it.
+
+209
+00:09:08,748 --> 00:09:13,086
+The GST tab gets each month ready for filing.
+
+210
+00:09:13,086 --> 00:09:15,688
+It opens on last month.
+
+211
+00:09:15,688 --> 00:09:18,583
+This list shows what is missing.
+
+212
+00:09:18,583 --> 00:09:21,472
+Press Bill details on each purchase,
+
+213
+00:09:21,472 --> 00:09:23,237
+enter the bill number,
+
+214
+00:09:23,237 --> 00:09:25,484
+and the vendor’s GST number.
+
+215
+00:09:25,484 --> 00:09:28,532
+Do the same for clients who have one.
+
+216
+00:09:28,532 --> 00:09:30,716
+Then download the GST pack,
+
+217
+00:09:30,716 --> 00:09:33,223
+and send it to your accountant,
+
+218
+00:09:33,223 --> 00:09:35,407
+who checks it and files it.
+
+219
+00:09:35,407 --> 00:09:38,177
+After filing, press Mark filed,
+
+220
+00:09:38,177 --> 00:09:40,232
+and the reminders stop.
+
+221
+00:09:40,932 --> 00:09:45,104
+Reminders lists what needs doing in each project.
+
+222
+00:09:45,104 --> 00:09:47,285
+Red ones are late.
+
+223
+00:09:47,285 --> 00:09:49,970
+You can add your own, once,
+
+224
+00:09:49,970 --> 00:09:52,655
+every week, or every month.
+
+225
+00:09:52,655 --> 00:09:55,328
+Press Done when it is finished.
+
+226
+00:09:56,028 --> 00:09:59,218
+The Daily report is the morning summary.
+
+227
+00:09:59,218 --> 00:10:01,947
+Choose any past day here.
+
+228
+00:10:01,947 --> 00:10:05,455
+Copy it for WhatsApp, or print it.
+
+229
+00:10:05,455 --> 00:10:08,533
+Add the email addresses that should get it,
+
+230
+00:10:08,533 --> 00:10:10,251
+and the time to send it.
+
+231
+00:10:10,251 --> 00:10:13,945
+Backup too attaches a copy of all the accounts,
+
+232
+00:10:13,945 --> 00:10:17,011
+so choose at most two people you trust.
+
+233
+00:10:17,011 --> 00:10:19,649
+In this demo no email is sent yet,
+
+234
+00:10:19,649 --> 00:10:22,520
+but you can download the backup here.
+
+235
+00:10:23,220 --> 00:10:25,935
+Import brings in an Excel sheet,
+
+236
+00:10:25,935 --> 00:10:28,820
+or a day book exported from Tally.
+
+237
+00:10:28,820 --> 00:10:30,409
+Choose the project,
+
+238
+00:10:30,409 --> 00:10:33,170
+check the rows, and press Import.
+
+239
+00:10:33,170 --> 00:10:36,680
+Rows that are already there are left out.
+
+240
+00:10:37,380 --> 00:10:40,289
+Last, People and access.
+
+241
+00:10:40,289 --> 00:10:43,489
+The owner sets each person’s role:
+
+242
+00:10:43,489 --> 00:10:45,748
+owner, accounts or site.
+
+243
+00:10:45,748 --> 00:10:48,963
+Add a person here, or remove one.
+
+244
+00:10:48,963 --> 00:10:51,251
+This is the largest bill that
+
+245
+00:10:51,251 --> 00:10:53,618
+can be paid without the owner.
+
+246
+00:10:53,618 --> 00:10:57,496
+Download a backup here, or restore one.
+
+247
+00:10:57,496 --> 00:11:01,667
+And Find searches every change anyone has made.
+
+248
+00:11:01,667 --> 00:11:04,962
+Site staff see only these six pages,
+
+249
+00:11:04,962 --> 00:11:06,152
+and no money.
+
+250
+00:11:06,852 --> 00:11:10,681
+So, every day: site staff mark attendance,
+
+251
+00:11:10,681 --> 00:11:14,327
+record material, and send a site report.
+
+252
+00:11:14,327 --> 00:11:16,829
+Accounts enter bills and payments,
+
+253
+00:11:16,829 --> 00:11:19,111
+and work through the reminders.
+
+254
+00:11:19,111 --> 00:11:21,871
+And the owner reads the daily report,
+
+255
+00:11:21,871 --> 00:11:24,557
+and approves orders and large bills.
+
+256
+00:11:24,557 --> 00:11:27,633
+The full written guide has every form,
+
+257
+00:11:27,633 --> 00:11:28,766
+with pictures.
+
+258
+00:11:28,766 --> 00:11:31,016
+Thank you for watching.
+
