@@ -21,20 +21,21 @@ a{color:inherit}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 .num,td.n,th.n{font-variant-numeric:tabular-nums lining-nums;text-align:right;white-space:nowrap}
+td.n+td:not(.n),th.n+th:not(.n){padding-left:26px}
 .muted{color:var(--muted)}
 header{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:22px;height:62px;padding:0 24px}
 .logo{text-decoration:none;font-weight:700;font-size:25px;line-height:.78;letter-spacing:-.04em;display:grid}
 .logo span{font-weight:300;justify-self:end}
 .tag{font-size:14px;color:var(--muted);white-space:nowrap}
-nav{display:flex;gap:4px;margin-left:auto}
-nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;text-decoration:none;font-weight:600;white-space:nowrap}
+.shell{display:grid;grid-template-columns:208px minmax(0,1fr)}nav{position:sticky;top:62px;align-self:start;height:calc(100dvh - 62px);overflow-y:auto;padding:18px 12px;background:#fff;border-right:1px solid var(--line)}nav b{display:block;font-size:14px;font-weight:500;color:var(--muted);padding:14px 12px 4px}nav b:first-child{padding-top:0}#burger{display:none;min-height:40px;padding:0 14px}
+nav a{display:flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;text-decoration:none;font-weight:600;white-space:nowrap}
 nav a:hover{background:var(--soft)}
 nav a[aria-current]{background:var(--ink);color:#fff}
 .me{display:flex;align-items:center;gap:8px;font-weight:500;font-size:14px;color:var(--muted);white-space:nowrap}.me select{min-height:40px;width:auto;color:var(--ink);font-weight:600}
 .filters{display:flex;flex-wrap:wrap;align-items:end;gap:10px 14px;margin:8px 0 10px}.filters label{width:190px}.filters p{margin-left:auto;padding-bottom:10px}
 .people{list-style:none;margin:10px 0;padding:0}.people li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:46px;overflow-wrap:anywhere}.people button{margin:0 0 0 auto}
 .addp{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.addp label{flex:1 1 220px}
-main{max-width:1240px;margin:0 auto;padding:26px 24px 80px}
+main{width:100%;max-width:1240px;margin:0 auto;padding:26px 24px 80px}.me{margin-left:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;white-space:nowrap;text-decoration:none}
 .btn.quiet{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .btn:hover{opacity:.86}
@@ -46,6 +47,11 @@ main{max-width:1240px;margin:0 auto;padding:26px 24px 80px}
 .back{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:var(--muted);font-weight:500}
 .back:hover{text-decoration:underline}
 .figs{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;background:#fff;border-radius:14px;margin-bottom:20px}
+.figs.four{grid-template-columns:repeat(4,1fr)}.figs.four>div:first-child b{font-size:22px;letter-spacing:0;line-height:inherit}
+.meter{position:relative;height:20px;display:flex;align-items:center}.meter u{position:absolute;top:0;height:20px;width:2px;background:var(--ink)}
+.two{max-width:560px}.two td{padding:8px 0}.sheet{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:16px}
+.att td{vertical-align:middle}.att select{min-width:150px;min-height:40px}.day{min-width:46px;min-height:44px;border:1.5px solid var(--line);border-radius:9px;background:#fff;font-weight:600;font-size:14px}.day.on{background:#e3eaf4;border-color:var(--bar)}.day:disabled{opacity:.55;cursor:default}
+td .row-act:first-child{margin-left:-8px}td.n .row-act:first-child{margin-left:0}
 .figs>div{padding:18px 20px;border-left:1px solid var(--line);min-width:0}
 .figs>div:first-child{border:0}
 .figs dt,.figs span{display:block;color:var(--muted);font-size:15px}
@@ -103,18 +109,18 @@ label.tick{display:flex;align-items:center;gap:10px;min-height:44px}
 .three b{display:block;font-size:23px;font-weight:600;font-variant-numeric:tabular-nums}
 .drop{border:2px dashed #8b949b;border-radius:14px;background:#fff;padding:28px 22px;display:grid;gap:12px;justify-items:start}
 .drop.over{border-color:var(--mark);background:#f2f5fd}
-@media(max-width:1000px){.figs{grid-template-columns:1fr 1fr}.figs>div{border:0;border-top:1px solid var(--line)}.figs>div:first-child{grid-column:1/-1}}
+@media(max-width:1000px){.shell{display:block}#burger{display:inline-flex}nav{display:none;position:fixed;inset:62px 0 0;height:auto;z-index:5;border:0;padding:12px 20px 40px}nav.open{display:block}nav a{min-height:46px;font-size:18px}.figs,.figs.four{grid-template-columns:1fr 1fr}.figs>div{border:0;border-top:1px solid var(--line)}.figs>div:first-child{grid-column:1/-1}.figs.four>div:first-child{grid-column:auto}}
 @media(max-width:760px){
-  header{height:auto;flex-wrap:wrap;gap:0 14px;padding:10px 14px 6px}
-  nav{width:100%;margin:6px 0 0;gap:2px;order:3}nav a{flex:1;justify-content:center;padding:0 6px;font-size:15px}
-  .tag{display:none}.me{margin-left:auto}.filters label{width:100%}.filters p{margin:0}
+  header{gap:12px;padding:0 14px}
+  .tag{display:none}.me{font-size:0;gap:0}.me select{font-size:16px;max-width:190px}.filters label{width:100%}.filters p{margin:0}
   main{padding:18px 14px 90px}h1{font-size:26px}
-  .figs>div{padding:13px 16px}.figs b{font-size:19px}.figs>div:first-child b{font-size:30px}
+  .figs>div{padding:13px 16px}.figs b{font-size:19px}.figs>div:first-child b{font-size:30px}.figs.four>div:first-child b{font-size:19px}
   .panel{padding:14px 16px}
   table.cards,table.cards tbody{display:block}table.cards thead{display:none}
   table.cards tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
   table.cards tr:last-child{border:0}
   table.cards td{display:block;border:0;padding:0!important;text-align:left;min-width:0;white-space:normal}
+  .shell table.cards td{padding:0!important}
   table.cards td[data-l]::before{content:attr(data-l);display:block;color:var(--muted);font-size:14px;font-weight:400}
   table.cards td:first-child,table.cards td.full{grid-column:1/-1}
   table.cards tr.client{background:var(--soft);border-radius:10px;padding:12px!important;border:0;margin-top:8px}
@@ -123,22 +129,29 @@ label.tick{display:flex;align-items:center;gap:10px;min-height:44px}
   .row-act{margin:0 0 0 -8px;min-height:44px}
   #mail{padding:20px 16px}.three b{font-size:18px}.three{gap:10px}
   .acts .btn{flex:1}
+  .bars.plan{grid-template-columns:1fr;gap:2px}.bars.plan .num{text-align:left;margin-bottom:10px}
+  .people li{flex-wrap:wrap;gap:0 10px;padding:6px 0}.people li>span{flex:1 1 100%}.people .tick{margin-left:0!important}.people button{margin-left:auto!important;white-space:nowrap}
 }
-@media print{header,.head,.note,#toast{display:none!important}body,main{background:#fff;padding:0}}
+@media print{header,nav,.head,.note,#toast{display:none!important}body,main{background:#fff;padding:0}.shell{display:block}}
 </style>
 </head>
 <body>
 <header>
   <a class="logo" href="#/" aria-label="Space Inc accounts, all projects">space<span>inc</span></a>
   <span class="tag">ERP Dashboard demo, made-up data</span>
-  <nav aria-label="Main"><a href="#/" data-n="">Clients</a><a href="#/company" data-n="company">Company</a><a href="#/report" data-n="report">Daily report</a><a href="#/import" data-n="import">Import</a></nav>
+  
+  <button class="btn quiet" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
   <label class="me">Entering as<select id="me"></select></label>
 </header>
 <p class="note" id="demo">Demo with made-up clients. Do not enter real accounts. Anything you add stays in this browser.</p>
+<div class="shell">
+<nav aria-label="Main" id="nav"><b>Projects</b><a href="#/" data-n="">Clients</a><a href="#/company" data-n="company">Company</a><a href="#/planning" data-n="planning">Planning</a><b>Buying</b><a href="#/purchasing" data-n="purchasing">Purchasing</a><a href="#/stock" data-n="stock">Stock</a><b>Money</b><a href="#/billing" data-n="billing">Invoices</a><a href="#/payroll" data-n="payroll">Wages</a><a href="#/accounts" data-n="accounts">Accounts</a><b>Reports</b><a href="#/report" data-n="report">Daily report</a><a href="#/import" data-n="import">Import</a><a href="#/access" data-n="access">People and access</a></nav>
 <main id="main" tabindex="-1" style="outline:0"></main>
+</div>
 <dialog id="dlg" aria-labelledby="dlg-t"></dialog>
 <div id="toast" role="status" hidden></div>
 <script src="import.js"></script>
+<script src="erp.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
