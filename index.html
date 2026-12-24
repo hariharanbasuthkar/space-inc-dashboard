@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space Inc Dashboard, demo</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101418;--bg:#eceeef;--muted:#4a5157;--line:#d0d5d8;--soft:#f5f6f7;--mark:#1446c8;--bad:#b3261e;--bar:#3f5f8a}
+*{box-sizing:border-box}
+body{margin:0;font:400 16px/1.45 Urbanist,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,p{margin:0}
+h1{font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+h2{font-size:19px;font-weight:600}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.num,td.n,th.n{font-variant-numeric:tabular-nums lining-nums;text-align:right;white-space:nowrap}
+.muted{color:var(--muted)}
+header{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:22px;height:62px;padding:0 24px}
+.logo{text-decoration:none;font-weight:700;font-size:25px;line-height:.78;letter-spacing:-.04em;display:grid}
+.logo span{font-weight:300;justify-self:end}
+.tag{font-size:14px;color:var(--muted);white-space:nowrap}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{background:var(--soft)}
+nav a[aria-current]{background:var(--ink);color:#fff}
+.me{display:flex;align-items:center;gap:8px;font-weight:500;font-size:14px;color:var(--muted);white-space:nowrap}.me select{min-height:40px;width:auto;color:var(--ink);font-weight:600}
+.filters{display:flex;flex-wrap:wrap;align-items:end;gap:10px 14px;margin:8px 0 10px}.filters label{width:190px}.filters p{margin-left:auto;padding-bottom:10px}
+.people{list-style:none;margin:10px 0;padding:0}.people li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:46px;overflow-wrap:anywhere}.people button{margin:0 0 0 auto}
+.addp{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.addp label{flex:1 1 220px}
+main{max-width:1240px;margin:0 auto;padding:26px 24px 80px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;white-space:nowrap;text-decoration:none}
+.btn.quiet{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn:hover{opacity:.86}
+.btn:disabled{opacity:.4;cursor:default}
+.head{display:flex;flex-wrap:wrap;align-items:end;gap:12px 20px;margin-bottom:20px}
+.head>div:first-child{margin-right:auto}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+#demo{background:#fff6dc;padding:8px 24px;font-size:15px;text-align:center}
+.back{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:var(--muted);font-weight:500}
+.back:hover{text-decoration:underline}
+.figs{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;background:#fff;border-radius:14px;margin-bottom:20px}
+.figs>div{padding:18px 20px;border-left:1px solid var(--line);min-width:0}
+.figs>div:first-child{border:0}
+.figs dt,.figs span{display:block;color:var(--muted);font-size:15px}
+.figs b{display:block;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums lining-nums;white-space:nowrap}
+.figs>div:first-child b{font-size:34px;line-height:1.15;letter-spacing:-.02em}
+.short{color:var(--bad);font-weight:600}
+.panel{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:20px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th{font-weight:500;font-size:14px;color:var(--muted);text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 12px 11px 0;border-bottom:1px solid #e6e9eb;vertical-align:top}
+tr:last-child td{border-bottom:0}
+th.n,td.n{padding-right:0;padding-left:18px}
+td small{display:block;color:var(--muted);font-size:14px}
+td a{font-weight:600;text-decoration:none}
+td a:hover{text-decoration:underline}
+tr.client td{background:var(--soft);font-weight:600}
+tr.client td:first-child{padding-left:12px;border-radius:8px 0 0 8px}
+tr.client td:last-child{padding-right:12px;border-radius:0 8px 8px 0}
+tr.job td:first-child{padding-left:28px}
+tr.job td:last-child,#jobs th:last-child{padding-right:12px}
+.row-act{border:0;background:none;padding:6px 8px;margin:-6px 0;border-radius:8px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.row-act:hover{background:var(--soft)}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:-6px 0 10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tabs button{border:0;background:none;min-height:46px;padding:0 14px;font-weight:600;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+.bars{display:grid;grid-template-columns:max-content minmax(60px,1fr) max-content;gap:10px 14px;align-items:center;margin:14px 0 0}
+.bars i{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--bar);min-width:2px}
+.need{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.none{padding:26px 0;color:var(--muted)}
+dialog{border:0;border-radius:16px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);color:var(--ink)}
+dialog::backdrop{background:#10141880}
+dialog form{padding:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 20px}
+.grid .all{grid-column:1/-1}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+label small{font-weight:400;color:var(--muted)}
+input,select{min-height:46px;width:100%;min-width:0;padding:0 12px;border:1.5px solid #8b949b;border-radius:10px;background:#fff;font-weight:400;font-size:16px}
+input[type=checkbox]{width:22px;min-height:22px;margin:0}
+label.tick{display:flex;align-items:center;gap:10px;min-height:44px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:0;margin:14px 0 0}
+.seg label{position:relative;display:block}
+.seg input{position:absolute;opacity:0;inset:0;min-height:0;height:100%}
+.seg span{display:flex;align-items:center;min-height:44px;padding:0 13px;border:1.5px solid var(--line);border-radius:10px}
+.seg input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seg input:focus-visible+span{outline:3px solid var(--mark);outline-offset:2px}
+.foot{display:flex;gap:8px;justify-content:flex-end}
+.err{color:var(--bad);font-weight:600;margin:0 0 12px}
+#toast{position:fixed;left:50%;bottom:22px;translate:-50% 0;background:var(--ink);color:#fff;border-radius:12px;padding:8px 8px 8px 18px;display:flex;align-items:center;gap:12px;min-height:52px;font-weight:600;z-index:9;max-width:calc(100vw - 24px)}
+#toast button{background:none;border:0;color:#fff;text-decoration:underline;min-height:40px;padding:0 10px;font-weight:600}
+#mail{background:#fff;border-radius:14px;max-width:720px;padding:28px 30px}
+.sub{display:grid;grid-template-columns:max-content 1fr;gap:2px 14px;padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+#mail h2{margin:26px 0 4px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}
+.three b{display:block;font-size:23px;font-weight:600;font-variant-numeric:tabular-nums}
+.drop{border:2px dashed #8b949b;border-radius:14px;background:#fff;padding:28px 22px;display:grid;gap:12px;justify-items:start}
+.drop.over{border-color:var(--mark);background:#f2f5fd}
+@media(max-width:1000px){.figs{grid-template-columns:1fr 1fr}.figs>div{border:0;border-top:1px solid var(--line)}.figs>div:first-child{grid-column:1/-1}}
+@media(max-width:760px){
+  header{height:auto;flex-wrap:wrap;gap:0 14px;padding:10px 14px 6px}
+  nav{width:100%;margin:6px 0 0;gap:2px;order:3}nav a{flex:1;justify-content:center;padding:0 6px;font-size:15px}
+  .tag{display:none}.me{margin-left:auto}.filters label{width:100%}.filters p{margin:0}
+  main{padding:18px 14px 90px}h1{font-size:26px}
+  .figs>div{padding:13px 16px}.figs b{font-size:19px}.figs>div:first-child b{font-size:30px}
+  .panel{padding:14px 16px}
+  table.cards,table.cards tbody{display:block}table.cards thead{display:none}
+  table.cards tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
+  table.cards tr:last-child{border:0}
+  table.cards td{display:block;border:0;padding:0!important;text-align:left;min-width:0;white-space:normal}
+  table.cards td[data-l]::before{content:attr(data-l);display:block;color:var(--muted);font-size:14px;font-weight:400}
+  table.cards td:first-child,table.cards td.full{grid-column:1/-1}
+  table.cards tr.client{background:var(--soft);border-radius:10px;padding:12px!important;border:0;margin-top:8px}
+  table.cards tr.client td{background:none}
+  table.cards tr.job{padding-left:12px}
+  .row-act{margin:0 0 0 -8px;min-height:44px}
+  #mail{padding:20px 16px}.three b{font-size:18px}.three{gap:10px}
+  .acts .btn{flex:1}
+}
+@media print{header,.head,.note,#toast{display:none!important}body,main{background:#fff;padding:0}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#/" aria-label="Space Inc accounts, all projects">space<span>inc</span></a>
+  <span class="tag">Dashboard demo, made-up data</span>
+  <nav aria-label="Main"><a href="#/" data-n="">Clients</a><a href="#/company" data-n="company">Company</a><a href="#/report" data-n="report">Daily report</a><a href="#/import" data-n="import">Import</a></nav>
+  <label class="me">Entering as<select id="me"></select></label>
+</header>
+<p class="note" id="demo">Demo with made-up clients. Do not enter real accounts. Anything you add stays in this browser.</p>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="import.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
