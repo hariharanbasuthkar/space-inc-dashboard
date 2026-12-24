@@ -12,10 +12,10 @@ const Importer = (() => {
       const n = v.getUint16(p + 28, true); files[new TextDecoder().decode(u.subarray(p + 46, p + 46 + n))] = { how: v.getUint16(p + 10, true), size: v.getUint32(p + 20, true), at: v.getUint32(p + 42, true) };
       p += 46 + n + v.getUint16(p + 30, true) + v.getUint16(p + 32, true);
     }
-    return async name => {
+    return Object.assign(async name => {
       const f = files[name]; if (!f) return null; const s = f.at + 30 + v.getUint16(f.at + 26, true) + v.getUint16(f.at + 28, true), d = u.subarray(s, s + f.size);
       return f.how ? new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text() : new TextDecoder().decode(d);
-    };
+    }, { names: Object.keys(files) });
   }
   async function xlsx(buf) {
     const get = await unzip(buf), xml = t => new DOMParser().parseFromString(t, 'application/xml'), all = (n, t) => [...n.getElementsByTagNameNS('*', t)];
@@ -65,5 +65,5 @@ const Importer = (() => {
     });
     out.forEach(e => delete e.bill); return { out, skipped, bills };
   }
-  return { read: async f => { const b = await f.arrayBuffer(), z = new Uint8Array(b, 0, Math.min(2, b.byteLength)); return z[0] === 80 && z[1] === 75 ? xlsx(b) : csv(new TextDecoder(z[0] === 255 ? 'utf-16le' : 'utf-8').decode(b)); }, table, entries, date, paise };
+  return { read: async f => { const b = await f.arrayBuffer(), z = new Uint8Array(b, 0, Math.min(2, b.byteLength)); return z[0] === 80 && z[1] === 75 ? xlsx(b) : csv(new TextDecoder(z[0] === 255 ? 'utf-16le' : 'utf-8').decode(b)); }, table, entries, date, paise, unzip };
 })();
