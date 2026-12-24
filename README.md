@@ -1,4 +1,4 @@
-# Space Inc Dashboard
+# Space Inc ERP Dashboard
 
 Demo of an accounts dashboard for an interiors and construction company. All clients, vendors and amounts are made up.
 
