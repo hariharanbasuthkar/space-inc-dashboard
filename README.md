@@ -26,3 +26,11 @@ This version keeps data in the browser only. It has no logins and does not send 
 To run it: `python -m http.server 8130`, then open http://localhost:8130
 
 `index.html` holds the page and styles, `app.js` the clients, entries and report, `erp.js` the business modules, `site.js` the construction and interiors modules, `remind.js` reminders and the backup zip, `import.js` the file reader.
+
+## Monthly GST
+
+`gst.js` prepares a zip for each month: GSTR-1 sheets, a GSTR-3B summary, a purchase register and a list of things to check. It does not file. The CSV columns follow the GST offline tool from memory, so compare them with the current template before importing.
+
+## Guide
+
+`guide/` holds the user guide (PDF) and the tutorial video (MP4).

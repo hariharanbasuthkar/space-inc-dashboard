@@ -6,6 +6,7 @@ function remindersFor(d) { // what matters on a given day, late things first
   for (const { i, left } of owing(d)) if (left && i.due <= soon) add(i.project, `Collect ${rs(left)} on ${i.no}`, i.due);
   for (const e of db.entries) if (e.type === 'out' && e.date <= d && !(e.paidOn && e.paidOn <= d) && age(e, d) >= 30) add(e.project, `Bill from ${e.party}, ${rs(e.amount)}, unpaid for ${plural(age(e, d), 'day')}`, '', { late: true });
   for (const r of db.reminders) if (!r.done && r.due <= soon) add(r.project, r.text, r.due, { id: r.id });
+  if (live) for (const [t, due] of gstDue(d)) if (due <= soon) add('', t, due);
   if (live) { // these show how things stand now, so they are left out of old reports
     for (const m of db.miles) if (!m.done && m.due <= soon) add(m.project, `${m.name} to finish`, m.due);
     for (const o of waiting()) add(o.project, `Owner to approve PO ${o.no}, ${o.item}`); for (const e of billsWaiting()) add(e.project, `Owner to approve ${rs(e.amount)} to ${e.party}`);
